@@ -1,0 +1,1688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026051311342900SWX1</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260513113429LBPGFS</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Informamos para cuidarnos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>3º de Educación Primaria</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Francisco Abel Saldaña Martinez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto para 3º de Educacion Primaria cuya finalidad es el fomento de la vida saludable.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778664624926</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mp3uzbms-r79zycq5y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbms-r79zycq5y</odePageId>
+      <odeBlockId>block-1778175592122-ahlyv5lk1</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbms-r79zycq5y</odePageId>
+          <odeBlockId>block-1778175592122-ahlyv5lk1</odeBlockId>
+          <odeIdeviceId>idevice-1778175592119-059001r5y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_8mhdvx8mhdvx8mhd.jpg" title="Portada" width="1280" height="714" alt="Portada" /></p>
+<h6>Imagen creada con NanoBanana </h6>
+<p>                                                                       Francisco Abel Saldaña Martínez</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778175592119-059001r5y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_8mhdvx8mhdvx8mhd.jpg\" title=\"Portada\" width=\"1280\" height=\"714\" alt=\"Portada\" /></p>\n<h6>Imagen creada con NanoBanana </h6>\n<p>                                                                       Francisco Abel Saldaña Martínez</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn1-if5da1i5v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Índice</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Índice</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Índice</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Índice</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn1-if5da1i5v</odePageId>
+      <odeBlockId>block-1778153437164-9xn44kzbq</odeBlockId>
+      <blockName>Índice</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn1-if5da1i5v</odePageId>
+          <odeBlockId>block-1778153437164-9xn44kzbq</odeBlockId>
+          <odeIdeviceId>idevice-1778153437162-mo1zwo0rb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Presentación y descripción</p>
+<ul>
+<li>Justificación</li>
+<li>Herramientas digitales a usar</li>
+<li>Tarea final</li>
+</ul>
+<p>2. Protección y autoría en internet</p>
+<p>3. Herramientas de curación</p>
+<ul>
+<li>Para el alumnado</li>
+<li>Para el profesorado</li>
+</ul>
+<p>4. Linea temporal</p>
+<p>5. Evaluación</p>
+<ul>
+<li>Criterios de evaluación</li>
+<li>Instrumentos de evaluación</li>
+</ul>
+<p>6. Guía didáctica</p>
+<p>7. Créditos</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778153437162-mo1zwo0rb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Presentación y descripción</p>\n<ul>\n<li>Justificación</li>\n<li>Herramientas digitales a usar</li>\n<li>Tarea final</li>\n</ul>\n<p>2. Protección y autoría en internet</p>\n<p>3. Herramientas de curación</p>\n<ul>\n<li>Para el alumnado</li>\n<li>Para el profesorado</li>\n</ul>\n<p>4. Linea temporal</p>\n<p>5. Evaluación</p>\n<ul>\n<li>Criterios de evaluación</li>\n<li>Instrumentos de evaluación</li>\n</ul>\n<p>6. Guía didáctica</p>\n<p>7. Créditos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn2-ilvc0rc21</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. Presentación y descripción.</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación y descripción.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Presentación y descripción.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1. Presentación y descripción.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn2-ilvc0rc21</odePageId>
+      <odeBlockId>block-1778178241870-wh6o9v2qa</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn2-ilvc0rc21</odePageId>
+          <odeBlockId>block-1778178241870-wh6o9v2qa</odeBlockId>
+          <odeIdeviceId>idevice-1778178241868-i7k79jbwy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Copia de Charming Kawaii Infographic for Kids' Podcast Project.jpg" width="572" height="1302" alt="presentacion proyecto" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h6>Imagen creada en Canva.</h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778178241868-i7k79jbwy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Copia de Charming Kawaii Infographic for Kids' Podcast Project.jpg\" width=\"572\" height=\"1302\" alt=\"presentacion proyecto\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<h6>Imagen creada en Canva.</h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn4-4hzudag6v</odePageId>
+  <odeParentPageId>page-mp3uzbn2-ilvc0rc21</odeParentPageId>
+  <pageName>Justificación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn4-4hzudag6v</odePageId>
+      <odeBlockId>block-1778178554662-q546i4iwq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn4-4hzudag6v</odePageId>
+          <odeBlockId>block-1778178554662-q546i4iwq</odeBlockId>
+          <odeIdeviceId>idevice-1778178554638-r22pbtrij</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto parte de la importancia de fomentar hábitos de vida saludable desde edades tempranas. A través de contenidos relacionados con la alimentación, la higiene, el descanso y el ejercicio físico, el alumnado reflexionará sobre cómo cuidar su cuerpo y mejorar su bienestar diario.</p>
+<p style="text-align: justify;">Además, el proyecto permite trabajar la expresión oral y escrita, favoreciendo que el alumnado aprenda a comunicar ideas de forma clara.</p>
+<p style="text-align: justify;">También se potencia el trabajo cooperativo, ya que el alumnado deberá organizarse, tomar decisiones y colaborar con sus compañeros para elaborar el producto final.</p>
+<p style="text-align: justify;">Por último, el uso de herramientas TIC tiene una finalidad práctica y educativa, promoviendo un uso responsable de la tecnología como medio para aprender, crear y compartir contenidos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778178554638-r22pbtrij","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto parte de la importancia de fomentar hábitos de vida saludable desde edades tempranas. A través de contenidos relacionados con la alimentación, la higiene, el descanso y el ejercicio físico, el alumnado reflexionará sobre cómo cuidar su cuerpo y mejorar su bienestar diario.</p>\n<p style=\"text-align: justify;\">Además, el proyecto permite trabajar la expresión oral y escrita, favoreciendo que el alumnado aprenda a comunicar ideas de forma clara.</p>\n<p style=\"text-align: justify;\">También se potencia el trabajo cooperativo, ya que el alumnado deberá organizarse, tomar decisiones y colaborar con sus compañeros para elaborar el producto final.</p>\n<p style=\"text-align: justify;\">Por último, el uso de herramientas TIC tiene una finalidad práctica y educativa, promoviendo un uso responsable de la tecnología como medio para aprender, crear y compartir contenidos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn5-06wmys4a8</odePageId>
+  <odeParentPageId>page-mp3uzbn2-ilvc0rc21</odeParentPageId>
+  <pageName>Herramientas digitales a usar</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales a usar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales a usar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn5-06wmys4a8</odePageId>
+      <odeBlockId>block-1778183372682-nwkvt73m4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn5-06wmys4a8</odePageId>
+          <odeBlockId>block-1778183372682-nwkvt73m4</odeBlockId>
+          <odeIdeviceId>idevice-1778183372681-wu94xe32t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Edpuzzle</strong></p>
+<p style="text-align: justify;"><a href="https://edpuzzle.com" title=""><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.10.10.png" width="194" height="91" alt="icono" style="display: block; margin-left: auto; margin-right: auto;" /></a><br />Esta herramienta se utilizará para trabajar los contenidos relacionados con los hábitos de vida saludable mediante vídeos interactivos. El alumnado podrá visualizar los vídeos y responder preguntas de comprensión durante el visionado.</p>
+<p style="text-align: justify;">-Favorece la atención y la motivación.<br />-Permite aprender de forma más visual e interactiva.<br />-Facilita la comprensión de los contenidos.</p>
+<p style="text-align: justify;">-Respeta los diferentes ritmos de aprendizaje.<br />-El docente puede comprobar el progreso del alumnado.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><iframe width="300" height="168" src="https://www.youtube.com/embed/st9C_sME1tM" allowfullscreen="allowfullscreen"></iframe><br /> <br /><strong>Audacity</strong></p>
+<p style="text-align: justify;"><a href="https://www.audacityteam.org" title=""><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.10.53.png" width="219" height="86" alt="icono" style="display: block; margin-left: auto; margin-right: auto;" /></a><br />Se utilizará para grabar el podcast final del noticiario saludable. El alumnado podrá practicar la expresión oral y escuchar posteriormente el resultado de su trabajo.</p>
+<p style="text-align: justify;">-Es una herramienta sencilla para grabar audio.<br />-Permite mejorar la expresión oral y la pronunciación.<br />-Favorece la creatividad y el trabajo cooperativo.<br />-Ayuda al alumnado a familiarizarse con el formato podcast.</p>
+<p style="text-align: justify;"><br /> <iframe width="300" height="168" src="https://www.youtube.com/embed/A8APjp4g84U" allowfullscreen="allowfullscreen"></iframe></p>
+<p style="text-align: justify;"><br /><strong>Blog Averroes</strong></p>
+<p><a href="https://blogsaverroes.juntadeandalucia.es" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.11.29.png" width="209" height="80" alt="icono" style="display: block; margin-left: auto; margin-right: auto;" /></a><br />El blog del centro servirá para publicar y compartir el podcast final con las familias y la comunidad educativa.</p>
+<p style="text-align: justify;">-Da visibilidad al trabajo del alumnado.<br />-Permite compartir el producto final de forma sencilla.<br />-Aumenta la motivación al tener una finalidad real.<br />-Favorece la comunicación entre escuela y familias.</p>
+<p style="text-align: justify;"></p>
+<p style="text-align: justify;"><iframe width="300" height="168" src="https://www.youtube.com/embed/K0D8Imd6pP4" allowfullscreen="allowfullscreen"></iframe></p>
+<p style="text-align: justify;"><br /> <br /><strong>Canva</strong></p>
+<p style="text-align: justify;"><a href="https://www.canva.com/es_es/" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.12.14.png" width="109" height="109" alt="icono" style="display: block; margin-left: auto; margin-right: auto;" /></a><br />Se utilizará para crear pequeños pictogramas y apoyos visuales dirigidos al alumnado con dificultades auditivas o con necesidad de refuerzo visual.</p>
+<p style="text-align: justify;">-Facilita la accesibilidad y la inclusión.<br />-Permite crear materiales visuales de forma sencilla.<br />-Ayuda a comprender mejor las instrucciones y contenidos.<br />-Favorece la atención y la organización visual del alumnado.</p>
+<p><br /></p>
+<p><iframe width="300" height="168" src="https://www.youtube.com/embed/pIl-JKvHj3A" allowfullscreen="allowfullscreen"></iframe></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778183372681-wu94xe32t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Edpuzzle</strong></p>\n<p style=\"text-align: justify;\"><a href=\"https://edpuzzle.com\" title=\"\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.10.10.png\" width=\"194\" height=\"91\" alt=\"icono\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a><br />Esta herramienta se utilizará para trabajar los contenidos relacionados con los hábitos de vida saludable mediante vídeos interactivos. El alumnado podrá visualizar los vídeos y responder preguntas de comprensión durante el visionado.</p>\n<p style=\"text-align: justify;\">-Favorece la atención y la motivación.<br />-Permite aprender de forma más visual e interactiva.<br />-Facilita la comprensión de los contenidos.</p>\n<p style=\"text-align: justify;\">-Respeta los diferentes ritmos de aprendizaje.<br />-El docente puede comprobar el progreso del alumnado.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><iframe width=\"300\" height=\"168\" src=\"https://www.youtube.com/embed/st9C_sME1tM\" allowfullscreen=\"allowfullscreen\"></iframe><br /> <br /><strong>Audacity</strong></p>\n<p style=\"text-align: justify;\"><a href=\"https://www.audacityteam.org\" title=\"\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.10.53.png\" width=\"219\" height=\"86\" alt=\"icono\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a><br />Se utilizará para grabar el podcast final del noticiario saludable. El alumnado podrá practicar la expresión oral y escuchar posteriormente el resultado de su trabajo.</p>\n<p style=\"text-align: justify;\">-Es una herramienta sencilla para grabar audio.<br />-Permite mejorar la expresión oral y la pronunciación.<br />-Favorece la creatividad y el trabajo cooperativo.<br />-Ayuda al alumnado a familiarizarse con el formato podcast.</p>\n<p style=\"text-align: justify;\"><br /> <iframe width=\"300\" height=\"168\" src=\"https://www.youtube.com/embed/A8APjp4g84U\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p style=\"text-align: justify;\"><br /><strong>Blog Averroes</strong></p>\n<p><a href=\"https://blogsaverroes.juntadeandalucia.es\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.11.29.png\" width=\"209\" height=\"80\" alt=\"icono\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a><br />El blog del centro servirá para publicar y compartir el podcast final con las familias y la comunidad educativa.</p>\n<p style=\"text-align: justify;\">-Da visibilidad al trabajo del alumnado.<br />-Permite compartir el producto final de forma sencilla.<br />-Aumenta la motivación al tener una finalidad real.<br />-Favorece la comunicación entre escuela y familias.</p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><iframe width=\"300\" height=\"168\" src=\"https://www.youtube.com/embed/K0D8Imd6pP4\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p style=\"text-align: justify;\"><br /> <br /><strong>Canva</strong></p>\n<p style=\"text-align: justify;\"><a href=\"https://www.canva.com/es_es/\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.12.14.png\" width=\"109\" height=\"109\" alt=\"icono\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a><br />Se utilizará para crear pequeños pictogramas y apoyos visuales dirigidos al alumnado con dificultades auditivas o con necesidad de refuerzo visual.</p>\n<p style=\"text-align: justify;\">-Facilita la accesibilidad y la inclusión.<br />-Permite crear materiales visuales de forma sencilla.<br />-Ayuda a comprender mejor las instrucciones y contenidos.<br />-Favorece la atención y la organización visual del alumnado.</p>\n<p><br /></p>\n<p><iframe width=\"300\" height=\"168\" src=\"https://www.youtube.com/embed/pIl-JKvHj3A\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn8-dzudzh6x5</odePageId>
+  <odeParentPageId>page-mp3uzbn2-ilvc0rc21</odeParentPageId>
+  <pageName>Tarea final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn8-dzudzh6x5</odePageId>
+      <odeBlockId>block-1778232576633-fkld2ipbw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn8-dzudzh6x5</odePageId>
+          <odeBlockId>block-1778232576633-fkld2ipbw</odeBlockId>
+          <odeIdeviceId>idevice-1778232576630-48mdrot6w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-07 a las 20.32.31.png" width="778" height="324" alt="Radio" /></p>
+<h6 style="text-align: center;">Imagen creada en Canva</h6>
+<p style="text-align: justify;">El <strong>producto final</strong> consistirá en la creación de un <strong>podcast</strong> en formato de noticiario saludable realizado por el alumnado de 3º de Educación Primaria.</p>
+<p style="text-align: justify;">Por equipos, el alumnado investigará sobre hábitos saludables relacionados con la alimentación, la higiene, el descanso y el ejercicio físico. Después redactarán pequeñas noticias y consejos que grabarán utilizando herramientas digitales de audio.</p>
+<p style="text-align: justify;">Finalmente, el podcast se publicará en el blog del centro para compartirlo con las familias y la comunidad educativa, dando sentido real al trabajo realizado en el aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778232576630-48mdrot6w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-07 a las 20.32.31.png\" width=\"778\" height=\"324\" alt=\"Radio\" /></p>\n<h6 style=\"text-align: center;\">Imagen creada en Canva</h6>\n<p style=\"text-align: justify;\">El <strong>producto final</strong> consistirá en la creación de un <strong>podcast</strong> en formato de noticiario saludable realizado por el alumnado de 3º de Educación Primaria.</p>\n<p style=\"text-align: justify;\">Por equipos, el alumnado investigará sobre hábitos saludables relacionados con la alimentación, la higiene, el descanso y el ejercicio físico. Después redactarán pequeñas noticias y consejos que grabarán utilizando herramientas digitales de audio.</p>\n<p style=\"text-align: justify;\">Finalmente, el podcast se publicará en el blog del centro para compartirlo con las familias y la comunidad educativa, dando sentido real al trabajo realizado en el aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbn9-zhmf273ud</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Protección y autoría en internet</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Protección y autoría en internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Protección y autoría en internet</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbn9-zhmf273ud</odePageId>
+      <odeBlockId>block-1778179704953-2m5775kqz</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbn9-zhmf273ud</odePageId>
+          <odeBlockId>block-1778179704953-2m5775kqz</odeBlockId>
+          <odeIdeviceId>idevice-1778179704951-0b046okkf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h6><img src="{{context_path}}/content/resources/Seguridad y licencias.jpg" width="539" height="1348" alt="seguridad" style="display: block; margin-left: auto; margin-right: auto;" /></h6>
+<h6>Imagen creada en Canva.</h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778179704951-0b046okkf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h6><img src=\"{{context_path}}/content/resources/Seguridad y licencias.jpg\" width=\"539\" height=\"1348\" alt=\"seguridad\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></h6>\n<h6>Imagen creada en Canva.</h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbna-llsyxk4i2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Herramientas de curación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbna-llsyxk4i2</odePageId>
+      <odeBlockId>block-1778280141299-10v9gkloe</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbna-llsyxk4i2</odePageId>
+          <odeBlockId>block-1778280141299-10v9gkloe</odeBlockId>
+          <odeIdeviceId>idevice-1778280141297-2ism6k71a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">He aquí una recopilación de diferentes <strong>recursos</strong> y herramientas digitales relacionados con el proyecto. Por un lado, se incluyen materiales dirigidos al <strong>alumnado</strong> para facilitar el aprendizaje sobre hábitos de vida saludable y el desarrollo del podcast final. Por otro lado, también se presentan herramientas TIC útiles para la <strong>práctica docente</strong> y la gestión diaria del aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778280141297-2ism6k71a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">He aquí una recopilación de diferentes <strong>recursos</strong> y herramientas digitales relacionados con el proyecto. Por un lado, se incluyen materiales dirigidos al <strong>alumnado</strong> para facilitar el aprendizaje sobre hábitos de vida saludable y el desarrollo del podcast final. Por otro lado, también se presentan herramientas TIC útiles para la <strong>práctica docente</strong> y la gestión diaria del aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnc-vc4s6b045</odePageId>
+  <odeParentPageId>page-mp3uzbna-llsyxk4i2</odeParentPageId>
+  <pageName>Para el alumnado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Para el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Para el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnc-vc4s6b045</odePageId>
+      <odeBlockId>block-1778279329287-wkzc6n2pp</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnc-vc4s6b045</odePageId>
+          <odeBlockId>block-1778279329287-wkzc6n2pp</odeBlockId>
+          <odeIdeviceId>idevice-1778279329284-4wvibmhg4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://padlet.com/fsalmar971/informamos-para-cuidarnos-tfprjwwvs1az63db" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-09 a las 0.32.15.png" width="1280" height="628" alt="Pad" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778279329284-4wvibmhg4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://padlet.com/fsalmar971/informamos-para-cuidarnos-tfprjwwvs1az63db\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-09 a las 0.32.15.png\" width=\"1280\" height=\"628\" alt=\"Pad\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnd-d84he8js5</odePageId>
+  <odeParentPageId>page-mp3uzbna-llsyxk4i2</odeParentPageId>
+  <pageName>Para el profesorado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Para el profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnd-d84he8js5</odePageId>
+      <odeBlockId>block-1778279106568-16rnd4pjj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnd-d84he8js5</odePageId>
+          <odeBlockId>block-1778279106568-16rnd4pjj</odeBlockId>
+          <odeIdeviceId>idevice-1778279106565-98e0qm1ha</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAAcPafFsAA41-5ERH6A==" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-09 a las 0.24.24.png" width="549" height="253" alt="sym" style="display: block; margin-left: auto; margin-right: auto;" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778279106565-98e0qm1ha","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAAcPafFsAA41-5ERH6A==\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-09 a las 0.24.24.png\" width=\"549\" height=\"253\" alt=\"sym\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbni-4sgv14356</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Linea temporal</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Linea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbni-4sgv14356</odePageId>
+      <odeBlockId>block-1778233224439-efjpmnyx9</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbni-4sgv14356</odePageId>
+          <odeBlockId>block-1778233224439-efjpmnyx9</odeBlockId>
+          <odeIdeviceId>idevice-1778233224436-nqvjtnenw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://prezi.com/view/MFZAg9WbKLB8VwwnWBqy/?referral_token=SYEck5lnB3FN" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.40.02.png" width="1280" height="985" alt="prezi" /></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778233224436-nqvjtnenw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://prezi.com/view/MFZAg9WbKLB8VwwnWBqy/?referral_token=SYEck5lnB3FN\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/Captura de Pantalla 2026-05-08 a las 11.40.02.png\" width=\"1280\" height=\"985\" alt=\"prezi\" /></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnj-fjyjrx7g9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnj-fjyjrx7g9</odePageId>
+      <odeBlockId>block-1778235377949-joniqa3i0</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnj-fjyjrx7g9</odePageId>
+          <odeBlockId>block-1778235377949-joniqa3i0</odeBlockId>
+          <odeIdeviceId>idevice-1778235377946-eh5mkrmgm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La evaluación de este proyecto combinará la <strong>evaluación formativa, </strong> la <strong>evaluación</strong> <strong>sumativa </strong>y la <strong>autoevaluación.</strong></p>
+<p style="text-align: justify;">La <strong>evaluación formativa</strong> estará presente durante todo el proceso mediante la observación, la revisión de tareas y el acompañamiento continuo del alumnado. Esto permitirá detectar dificultades, ofrecer ayuda y realizar mejoras antes de llegar al producto final. Además, favorecerá que el alumnado sea más consciente de su propio aprendizaje y participe de forma más activa en él.</p>
+<p style="text-align: justify;">La <strong>evaluación sumativa</strong> se aplicará principalmente en el producto final, valorando el podcast realizado por cada grupo. De esta forma, se podrá comprobar el grado de adquisición de los aprendizajes trabajados a lo largo del proyecto, tanto en relación con los hábitos saludables como con la expresión oral, el trabajo cooperativo y el uso de herramientas digitales.</p>
+<p style="text-align: justify;">La <strong>autoevaluación</strong> tendrá un papel importante dentro del proyecto, ya que ayuda al alumnado a reflexionar sobre su propio trabajo, reconocer sus avances y tomar conciencia de aquello que puede mejorar. Al finalizar el proyecto, el alumnado realizará una pequeña autoevaluación sobre su participación, esfuerzo y aprendizaje durante la elaboración del noticiario saludable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778235377946-eh5mkrmgm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La evaluación de este proyecto combinará la <strong>evaluación formativa, </strong> la <strong>evaluación</strong> <strong>sumativa </strong>y la <strong>autoevaluación.</strong></p>\n<p style=\"text-align: justify;\">La <strong>evaluación formativa</strong> estará presente durante todo el proceso mediante la observación, la revisión de tareas y el acompañamiento continuo del alumnado. Esto permitirá detectar dificultades, ofrecer ayuda y realizar mejoras antes de llegar al producto final. Además, favorecerá que el alumnado sea más consciente de su propio aprendizaje y participe de forma más activa en él.</p>\n<p style=\"text-align: justify;\">La <strong>evaluación sumativa</strong> se aplicará principalmente en el producto final, valorando el podcast realizado por cada grupo. De esta forma, se podrá comprobar el grado de adquisición de los aprendizajes trabajados a lo largo del proyecto, tanto en relación con los hábitos saludables como con la expresión oral, el trabajo cooperativo y el uso de herramientas digitales.</p>\n<p style=\"text-align: justify;\">La <strong>autoevaluación</strong> tendrá un papel importante dentro del proyecto, ya que ayuda al alumnado a reflexionar sobre su propio trabajo, reconocer sus avances y tomar conciencia de aquello que puede mejorar. Al finalizar el proyecto, el alumnado realizará una pequeña autoevaluación sobre su participación, esfuerzo y aprendizaje durante la elaboración del noticiario saludable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnk-gxn14cawy</odePageId>
+  <odeParentPageId>page-mp3uzbnj-fjyjrx7g9</odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnk-gxn14cawy</odePageId>
+      <odeBlockId>block-1778234662904-m0paw41uo</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnk-gxn14cawy</odePageId>
+          <odeBlockId>block-1778234662904-m0paw41uo</odeBlockId>
+          <odeIdeviceId>idevice-1778234662902-i8au5w2vj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Whimsical Kawaii Infographic of Evaluation Criteria.jpg" width="485" height="923" alt="Criterios de evaluacion" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h6>Imagen creada en Canva.</h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778234662902-i8au5w2vj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Whimsical Kawaii Infographic of Evaluation Criteria.jpg\" width=\"485\" height=\"923\" alt=\"Criterios de evaluacion\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<h6>Imagen creada en Canva.</h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnk-zdk80g6hg</odePageId>
+  <odeParentPageId>page-mp3uzbnj-fjyjrx7g9</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnk-zdk80g6hg</odePageId>
+      <odeBlockId>block-1778236060180-enh5l71yw</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnk-zdk80g6hg</odePageId>
+          <odeBlockId>block-1778236060180-enh5l71yw</odeBlockId>
+          <odeIdeviceId>idevice-1778236060177-2th5etaep</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Kawaii Educational Evaluation Infographic 1.jpg" width="380" height="937" alt="Instrumentos evaluacion" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<h6>Imagen creada en Canva.</h6>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778236060177-2th5etaep","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Kawaii Educational Evaluation Infographic 1.jpg\" width=\"380\" height=\"937\" alt=\"Instrumentos evaluacion\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<h6>Imagen creada en Canva.</h6>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnl-nwzqhqpz6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnl-nwzqhqpz6</odePageId>
+      <odeBlockId>block-1778284449443-wfg7npz2x</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnl-nwzqhqpz6</odePageId>
+          <odeBlockId>block-1778284449443-wfg7npz2x</odeBlockId>
+          <odeIdeviceId>idevice-1778284449441-l6w6ilnwm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><a href="https://drive.google.com/file/d/1kHsFCEv3O7kMjriCOVHKTez0EsjC8nhB/view?usp=drive_link" target="_blank" title="" rel="noopener">Descarga de la guía didáctica.</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778284449441-l6w6ilnwm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><a href=\"https://drive.google.com/file/d/1kHsFCEv3O7kMjriCOVHKTez0EsjC8nhB/view?usp=drive_link\" target=\"_blank\" title=\"\" rel=\"noopener\">Descarga de la guía didáctica.</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mp3uzbnm-8sbt3j7dl</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mp3uzbnm-8sbt3j7dl</odePageId>
+      <odeBlockId>block-1778439772657-tpa0b1swc</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mp3uzbnm-8sbt3j7dl</odePageId>
+          <odeBlockId>block-1778439772657-tpa0b1swc</odeBlockId>
+          <odeIdeviceId>idevice-1778439772655-8fuxun7ji</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Informamos para cuidarnos</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Proyecto para 3º de Educación Primaria cuya finalidad es el fomento de la vida saludable.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Francisco Abel Saldaña Martínez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#06ac30;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
